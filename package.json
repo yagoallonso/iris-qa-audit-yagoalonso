@@ -1,0 +1,22 @@
+{
+  "name": "iris-qa-audit",
+  "version": "1.0.0",
+  "description": "Independent QA audit of the Iris Sciences Operational Console",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:recon": "playwright test --grep @recon",
+    "test:security": "playwright test --grep @security",
+    "test:lifecycle": "playwright test --grep @lifecycle",
+    "test:data": "playwright test --grep @data-integrity",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen ${BASE_URL:-https://iris.revelarautomation.com}",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.6.0"
+  }
+}

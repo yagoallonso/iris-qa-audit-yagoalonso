@@ -1,0 +1,7 @@
+node_modules/
+.env
+.auth/
+artifacts/
+playwright-report/
+test-results/
+blob-report/
